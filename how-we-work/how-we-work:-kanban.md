@@ -46,7 +46,7 @@
 * Manage risk
 
 ## Tools
-* Priority meetings / backlog grooming
+* Priority meetings / backlog refinment
 * Standups
 * Retrospectives
 * *Information Radiators* - dashboard with current project status
@@ -104,7 +104,7 @@ In Kanban there is the concept of "classes of service" that tells us something a
 ### Using the Zenhub board
 1. Use templates for creating issues. Templates exist for User Stories, Tasks and Bugs in addition to built-in issue type Epic.
 1. Write the gist of the issue in the subject. For a US that would be the entire US text (As a user bla bla bla…).
-1. All new issues except bugs should be put in the **Backlog**. They will be prioritized during a grooming session.
-1. Bugs are always put on top of the **Prioritized** column. The backlog is not to be filled with bugs we would fix at a later stage. Critical bugs are also flagged `High Priority`.
+1. All new issues except bugs should be put in the **Backlog**. They will be prioritized during a refinement session.
+1. Bugs are always put on top of the **To Do** column. The backlog is not to be filled with bugs we would fix at a later stage. Critical bugs are also flagged `High Priority`.
 1. Make sure you finish any issue that you start. Issues move to the **RIGHT**, not to the left. If stuck, get some help!
-1. Issues that exist to the right of the **Prioritized** column must have an asignee.
+1. Issues that exist to the right of the **To Do** column must have an asignee.
