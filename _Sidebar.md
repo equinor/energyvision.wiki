@@ -7,3 +7,4 @@
   * [Meetings](./how-we-work:-meetings)
 * Retrospectives
   * [05.02.2021](./retrospectives:-20210205)
+* [GitHub Actions](./github-actions)
