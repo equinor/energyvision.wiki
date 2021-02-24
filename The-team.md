@@ -10,3 +10,4 @@
 |Wenche Tollevesen|Developer|Monday, Wednesday and partly Friday|
 |Victor Nystad|Developer|Monday, Wednesday and partly Friday|
 |Sven Van Steenis|Developer|
+|Petter Wildhagen|Tester|TBD

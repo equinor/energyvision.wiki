@@ -102,9 +102,16 @@ In Kanban there is the concept of "classes of service" that tells us something a
 1. Major – a regular task (or issue in Zenhub). All tasks should default to the same class when added to the board.
 
 ### Using the Zenhub board
-1. Use templates for creating issues. Templates exist for User Stories, Tasks and Bugs in addition to built-in issue type Epic.
-1. Write the gist of the issue in the subject. For a US that would be the entire US text (As a user bla bla bla…).
-1. All new issues except bugs should be put in the **Backlog**. They will be prioritized during a refinement session.
-1. Bugs are always put on top of the **To Do** column. The backlog is not to be filled with bugs we would fix at a later stage. Critical bugs are also flagged `High Priority`.
-1. Make sure you finish any issue that you start. Issues move to the **RIGHT**, not to the left. If stuck, get some help!
-1. Issues that exist to the right of the **To Do** column must have an asignee.
+- Use templates for creating issues. Templates exist for User Stories, Tasks and Bugs in addition to built-in issue type Epic.
+- Write the gist of the issue in the subject. For a US that would be the entire US text (As a user bla bla bla…).
+- All new issues except epics and bugs should be put in the `"🗂 Backlog"`. They will be prioritized during a refinement session.
+- Bugs are always put on top of the `"🎬 To Do"` column. The backlog is not to be filled with bugs we would fix at a later stage. Critical bugs are also flagged `High Priority`.
+- Bugs can be marked as high priority in ZenHub. This should be done for blockers and critical ones (ref Classes of service above).
+- Epics have their own column, called `"🏔 Epics"`. They do not move across the board, but are closed when all corresponding issues are closed.
+- The column `"🎨 Discovery"` is for User Stories or tasks that need some work in order to be ready for implementation/development. In this phase the design and final acceptance criteria are established. 
+- To make sure everything is clear and ready for implementation, issues (including design and acceptance criteria) are reviewed and refined by more than one person. During this phase the issue will rest at the `"🚦 Review design"` column.
+- Make sure you finish any issue that you start. Issues move to the **RIGHT**, not to the left. If stuck, get some help!
+- There is one exception to ⬆️, and that is concerning user stories that have been tested and not accepted. In this case the US is moved back to `"🤓 Ready for implementation"`
+- Issues that exist to the right of the `"🎬 To Do"` column must have an asignee.
+- Learn some keyboard shortcuts for ZenHub. That makes your life much brighter ☀️
+- Get to know the lables that exist for the project and how they have been applied on other issues. They provide extra information to our _information radiator_.
