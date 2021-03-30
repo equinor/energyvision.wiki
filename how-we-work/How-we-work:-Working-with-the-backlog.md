@@ -3,12 +3,12 @@
 ## Tasks
 These are the tasks needed for keeping the backlog in good shape:
 
-- [Write Epics and high level User Stories (stories)](write-epics-and-high-level-user-stories)
-- [Prioritize stories](prioritize-user-stories)
-- [Split stories into smaller chunks](split-user-stories-into-smaller-chunks)
-- [Create tasks from stories](create-tasks-from-user-stories)
-- ([Add story points](add-story-points))
-- [Plan next iteration](Plan-next-iteration)
+- [Write Epics and high level User Stories (stories)](#write-epics-and-high-level-user-stories)
+- [Prioritize stories](#prioritize-user-stories)
+- [Split stories into smaller chunks](#split-user-stories-into-smaller-chunks)
+- [Create tasks from stories](#create-tasks-from-user-stories)
+- ([Add story points](#add-story-points))
+- [Plan next iteration](#plan-next-iteration)
 
 ### Write Epics and high level User Stories
 _**Responsible:**_ PO  
