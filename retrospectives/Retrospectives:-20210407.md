@@ -10,9 +10,14 @@ Participants: Birte Thornquist, Nicholas Haggerty, Nils Magne Lunde, Sven Van St
 - When an issue is moved to implementation review and need more design  shall we create new discover/design issues?  ( Birte Thornquist )
 - The little daises died in the blizzard  ( Victor Nystad )
 - Have not quite master the level of specification of the design  ( Birte Thornquist )
-- (lack of) sanity in Typescript. (lack of) Typescript in Sanity  ( Nils Magne Lunde )
-- What are tests?. Haven't done much on testing yet (just some dummy unit tests)  ( Nils Magne Lunde )
-- Lack of Zen in Zenhub. Zenhub is a bit too complicated for my taste. User stories are great  but hard to know where something belongs sometimes.. Lack of flow in the board. Struggling with the board a bit. The board is not working great. User stories are to general and end up stayin on the board for too long. Issues are staying too long in the review status  ( Nils Magne Lunde )
+- (lack of) Typescript in Sanity  ( Nils Magne Lunde )
+- What are tests? Haven't done much on testing yet (just some dummy unit tests)  ( Nils Magne Lunde )
+- Lack of Zen in Zenhub. 
+  - Zenhub is a bit too complicated for my taste. User stories are great but hard to know where something belongs sometimes.. 
+  - Lack of flow in the board. 
+  - Struggling with the board a bit. 
+  - The board is not working great. User stories are to general and end up stayin on the board for too long. 
+  - Issues are staying too long in the review status  ( Nils Magne Lunde )
 - How to have expectations on progress with part time workers  ( Wenche Tollevsen )
 - Everyone not always in sync when it comes to prioritizations and what to work on  ( Nils Magne Lunde )
 - Still alot of unknowns. Localisation / tagging / archiving +++  ( Nicholas Haggerty )
