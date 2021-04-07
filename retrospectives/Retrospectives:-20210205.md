@@ -1,5 +1,3 @@
-# Retrospective 05.02.2021
-
 Participants: Birte Thornquist, Nicholas Haggerty, Nils Magne Lunde, Sven, Victor Nystad, Wenche Tollevsen
 
 ## 😠 Mad
