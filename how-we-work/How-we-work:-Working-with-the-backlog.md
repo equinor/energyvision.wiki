@@ -16,7 +16,7 @@ _**When:**_ TBD
 _**What:**_ The product owner (with help from SDM) is responsible for adding the high level user stories needed in order to reach desired functional level for a product.
 
 ### Prioritize User Stories
-_**Responsible:**_ PO  
+_**Responsible:**_ PO together with the team 
 _**What:**_ It is important that the backlog is somewhat prioritized because that makes it easier for the team to focus on the right stories. The most important stories should be at the top of the backlog, and if priorities change, the PO must make sure the backlog is updated accordingly.  
 
 ### Split User Stories into smaller chunks
@@ -48,7 +48,7 @@ _**What:**_ In order to make any kind of prediction for how much the team can de
 _**How:**_ Add story points to sub-tasks when creating them. **This item needs to be discussed before adding more information.**
 
 ### Plan next iteration
-_**Responsible:**_ Dev team together with SDM  
+_**Responsible:**_ PO and SDM  
 _**When:**_ When current iteration is coming to an end  
 _**What:**_ This activity is about planning what the team will focus on the coming weeks. One iteration may typically be 2-5 weeks, and should cover one specific topic or theme. The iteration should be filled with user stories (w/sub-tasks) that are needed in order to deliver on that topic/theme at a desired/specific level.  
-_**How:**_ The PO should already have prioritized the backlog with the most important stories at the top. Start at the top and identify the Epics (preferrable 1-2) and user stories that make up a good delivery that makes sense for the project. The length of the iteration depends on the size of the stories, but try not to add too much into one iteration. It should be completed within weeks rather than months!
+_**How:**_ The PO should already have prioritized the backlog with the most important stories at the top. Include one person from the Dev team and start at the top of the backlog. Identify the Epics (preferrable 1-2) and user stories that make up a good delivery that makes sense for the project. The length of the iteration depends on the size of the stories, but try not to add too much into one iteration. It should be completed within weeks rather than months!
