@@ -40,9 +40,9 @@ Participants: Birte Thornquist, Nicholas Haggerty, Nils Magne Lunde, Sven, Victo
 
 
 ## ☑️ Action items
-- [x] Open Teams call? [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Open Teams call? [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] More pair programming [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Online kickoff? [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [x] Follow up on "part-time" resources on the project. Check in a few weeks how it's been working. [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Online kickoff? [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Follow up on "part-time" resources on the project. Check in a few weeks how it's been working. [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 
 :relieved:
