@@ -48,7 +48,7 @@ Participants: Birte Thornquist, Nicholas Haggerty, Nils Magne Lunde, Sven Van St
 
 
 ## ☑️ Action items
-- [ ] Not notified when build fails. -> Set up integration between Radix and Slack [ Status: Open, Responsible: Not Assigned ]  ( Wenche Tollevsen )
-- [ ] Find a better workflow  user stories  tasks  etc [ Status: Open, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
-- [ ] Reorganize the board (use separate boards  filters  or what not) to make it simpler to use [ Status: Open, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
-- [ ] Schedule a virtual kick-off/social event after work hours [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Not notified when build fails. -> Set up integration between Radix and Slack [ Status: Rejected, Responsible: Not Assigned ]  ( Wenche Tollevsen )
+- [ ] Find a better workflow  user stories  tasks  etc [ Status: In Progress, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
+- [ ] Reorganize the board (use separate boards  filters  or what not) to make it simpler to use [ Status: In Progress, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
+- [x] Schedule a virtual kick-off/social event after work hours [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
