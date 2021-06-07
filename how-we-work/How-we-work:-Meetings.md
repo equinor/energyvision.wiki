@@ -8,4 +8,3 @@
 |Backlog refinement|Mon|Team|PO and SDM|1 hour session|[Article about the backlog](https://www.agilesparks.com/blog/backlog-vs-to-do/)|
 |Team retrospective|First Wed/Month|Team|SDM|1-hour session|[Reetro](https://reetro.io/)<br>[Agile retrospective](https://searchsoftwarequality.techtarget.com/definition/Agile-retrospective)|
 |Demo|Every 3rd month|PO and SDM|PM, PO and SDM|Demo and report progress to steering committee||
-

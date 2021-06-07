@@ -12,12 +12,12 @@ These are the tasks needed for keeping the backlog in good shape:
 
 ### Write Epics and high level User Stories
 _**Responsible:**_ PO  
-_**When:**_ TBD  
+_**When:**_ AdHoc
 _**What:**_ The product owner (with help from SDM) is responsible for adding the high level user stories needed in order to reach desired functional level for a product.
 
 ### Prioritize User Stories
-_**Responsible:**_ PO together with the team 
-_**What:**_ It is important that the backlog is somewhat prioritized because that makes it easier for the team to focus on the right stories. The most important stories should be at the top of the backlog, and if priorities change, the PO must make sure the backlog is updated accordingly.  
+_**Responsible:**_ PO togheter with Dev team  
+_**What:**_ It is important that the backlog is somewhat prioritized because that makes it easier for the team to focus on the right stories. The most important stories should be at the top of the backlog, and if priorities change, the PO must make sure the backlog is updated accordingly. Dev team gives input on the prioritizations from a technical perspective.  
 
 ### Split User Stories into smaller chunks
 _**Responsible:**_ SDM with help from Dev team  
