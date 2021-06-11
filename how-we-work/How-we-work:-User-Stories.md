@@ -53,5 +53,14 @@ Of course, the user story will have to meet the team’s [definition of ready](h
 
 If the organisational concern is to keep a certain level of solution documentation it’s much better to do this at an [epic](http://manifesto.co.uk/agile-concepts-user-stories/) level and update as each story affects the epic. And remember that all documentation should itself deliver value for someone e.g. an editorial or support team.
 
+## Alternatives
+Sometimes a traditional user story might seem ackward. There might not be a user that would directly benefit from the task. In these cases **Problem Stories** may be a better approach: 
+
+>*In order to < solve problem >, we will < build solution >*
+
+Example:  
+`In order to prevent the user from entering wrong data into the database, we need to add validation to the input fields`
+
 ## Other resources
 https://www.visual-paradigm.com/guide/agile-software-development/what-is-user-story/
+https://medium.com/serious-scrum/unheralded-alternatives-to-user-stories-f1d787fc2278
