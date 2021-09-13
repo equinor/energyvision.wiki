@@ -35,8 +35,8 @@ Participants: Nicholas Haggerty, Nils Magne Lunde, Padmaja, Sven, Victor Nystad,
 
 
 ## ☑ Action items
-- [ ] Schedule a day when everyone will work on plan B next week [ Status: Open, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
-- [ ] Look into how we can make a structure for finding things in Figjam [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Schedule a day when everyone will work on plan B next week [ Status: Open, Responsible: Nils Magne Lunde ]  ( Nils Magne Lunde )
+- [x] Look into how we can make a structure for finding things in Figjam [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] When new developer is onboarded  take another look at testing [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 
 
