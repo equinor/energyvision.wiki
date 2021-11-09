@@ -11,4 +11,5 @@
   * [07.04.2021](./retrospectives:-20210407)
   * [05.05.2021](./retrospectives:-20210505)
   * [02.09.2021](./retrospectives:-20210902)
+  * [08.11.2021](./retrospectives:-20211108)
 * [GitHub Actions](./github-actions)
