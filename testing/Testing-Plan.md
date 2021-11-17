@@ -21,7 +21,29 @@ This section contains a definition of what is in scope for this test plan. What 
     *   Scrolling
     *   Resizing
     *   Use different devices
+*   It is easy to find contact information
+
+### Important features for the editors
+
+*   Ability to publish content
+*   It is easy to locate where to view or add content
+    *   Menu structure
+*   Components are working as expected™
+*   Components added in the Studio is reflected on the web
+*   Editors are only allowed to view/add/publish certain content
 
 ## Out of scope
 
-This section explains what is not in scope of this test plan.
+This section explains what will have less focus in this test plan.
+
+*   Validation of input data
+*   Testing features provided by Sanity (components f.ex.)
+
+## Risks & assumptions
+
+*   Deadline is not far from now
+*   Big issues not worked on yet
+*   Technical debt
+*   Bugs and missing features that have been put into the backlog
+
+## Tools
