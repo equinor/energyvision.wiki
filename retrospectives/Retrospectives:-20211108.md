@@ -38,9 +38,9 @@ Participants: Ådne Gutubakken Forslund, Birte Thornquist, Nicholas Haggerty, Ni
 
 
 ## ☑ Action items
-- [ ] Bring up things that need to be escalated [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Bring up things that need to be escalated [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Regression testing  e2e testing  etc [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Discuss process with Sanity [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Discuss process with Sanity [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Plan for maintenance phase [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Schedule refinement meetings [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Schedule refinement meetings [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Keep everyone motivated [ Status: Open, Responsible: Team ]  ( Nils Magne Lunde )
