@@ -8,16 +8,16 @@
     * Add a new entry to the datasets array - the first value will be set as the default language.
 
 1. **Add the dataset name to the file satellites.json in the repository root**
-    This triggers the creation of a docker image for both the web app and the sanity studio during the pipeline.
-    The array is read by the files .github/workflows/studio.yaml and .github/workflows/web.yaml and used as a matrix strategy for the job.
+    * This triggers the creation of a docker image for both the web app and the sanity studio during the pipeline.
+    * The array is read by the files .github/workflows/studio.yaml and .github/workflows/web.yaml and used as a matrix strategy for the job.
 
 1. **Add the necessary radix configuration to the radixconfig.yaml file, in order to run the docker image as an app in radix.**
     * Add the configuration for the web instance. Find examples in the file.
     * Add the configuration for the studio instance. Find examples in the file.
 
 1. **Blacklist unwanted features for the satellite in the file web/common/helpers/datasetHelpers.ts**
-    The way this is handled should be improved in a near future.
-    A similar approach should be implemented for the studio.
+    * The way this is handled should be improved in a near future.
+    * A similar approach should be implemented for the studio.
 
 1. **Push changes to main and wait for GitHub actions to run**
 
@@ -27,4 +27,4 @@
     * Restart the app
 
 1. **Go to sanity.io and enable CORS to the new satellite site**
-    Satellite url can be found in radix, or <https://web-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
+    * Satellite url can be found in radix, or <https://web-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
