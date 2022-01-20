@@ -26,5 +26,6 @@
     * Add SANITY_API_TOKEN
     * Restart the app
 
-1. **Go to sanity.io and enable CORS to the new satellite site**
-    * Satellite url can be found in radix, or <https://web-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
+1. **Go to sanity.io and enable CORS to the new satellite studio**
+    * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
+
