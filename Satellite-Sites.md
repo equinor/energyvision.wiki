@@ -27,5 +27,6 @@
 1. **Cookiebot configuration**
     * Log in to Cookiebot console, under Domains tab , add the new satellite site url. 
     * To add translation for the Cookiebot dialog and the Cookie declaration component, go to the Content tab, add the language variant and fill in the relevant translation text. 
+    * Verify that the correct language code is set for the data-culture attribute in the script tag of Cookiebot script. 
 
 
