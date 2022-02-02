@@ -25,8 +25,8 @@
     * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
 
 1. **Cookiebot configuration**
-    * Log in to [Cookiebot console](https://manage.cookiebot.com/en/manage), under Domains tab , add the new satellite site url. 
-    * To add translation for the Cookiebot dialog and the Cookie declaration component, go to the Content tab, add the language variant and fill in the relevant translation text. 
+    * Log in to the [Cookiebot console](https://manage.cookiebot.com/en/manage), under Domains tab, add the new satellite site url. 
+    * To add a translation to the Cookiebot dialog and the Cookie declaration component, go to the Content tab, add the language variant and fill in the relevant translation text. 
     * Verify that the correct language code is set for the data-culture attribute in the script tag of Cookiebot script. 
 
 
