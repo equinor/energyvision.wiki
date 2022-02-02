@@ -24,3 +24,8 @@
 1. **Go to manage.sanity.io and enable CORS in the API tab to the new satellite studio**
     * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-energyvision-dev.radix.equinor.com/>
 
+1. **Cookiebot configuration**
+    * Log in to Cookiebot console, under Domains tab , add the new satellite site url. 
+    * To add translation for the Cookiebot dialog and the Cookie declaration component, add the language variant with its relevant translation under the Content tab. 
+
+
