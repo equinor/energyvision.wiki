@@ -28,11 +28,11 @@ Participants: Ådne Gutubakken Forslund, Birte Thornquist, Nicholas Haggerty, Me
 
 
 ## ☑ Action items
-- [ ]  Always tag someone when moving issues to QA! [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Walk through the entire backlog and discuss issues. Make plan on how to handle "enhancements" [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Clearly defined process for how we work with Sanity vs Web and when to add content [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Discuss process within dev team [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Plan for session where dev team and some editors go through a defined set of pages. What is missing? What is not working? etc [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x]  Always tag someone when moving issues to QA! [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Walk through the entire backlog and discuss issues. Make plan on how to handle "enhancements" [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Clearly defined process for how we work with Sanity vs Web and when to add content [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [ ] Discuss process within dev team [ Status: In progress, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [ ] Plan for session where dev team and some editors go through a defined set of pages. What is missing? What is not working? etc [ Status: In progress, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Guidelines for meetings  when to use camera ++ [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Revisit retro every week [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 

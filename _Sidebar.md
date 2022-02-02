@@ -13,5 +13,6 @@
   * [02.09.2021](./retrospectives:-20210902)
   * [08.11.2021](./retrospectives:-20211108)
   * [05.01.2022](./retrospectives:-20220105)
+  * [02.02.2022](./retrospectives:-20220202)
 * [GitHub Actions](./github-actions)
 * [Satellite sites](./satellite-sites)
