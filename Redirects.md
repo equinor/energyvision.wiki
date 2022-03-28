@@ -3,8 +3,8 @@ Redirects are handled through the Sanity CMS by creating a new redirect document
 All redirects created are permanent redirects.
 To create a new redirect:
 
-1. Type in the old slug without the domain, starting with '/', in the 'From' field. Example: /this-is-an/example
-2. In the 'To' field, select the Page that the redirect should link to
+1. Type in the old slug without the domain, starting with `/`, in the `From` field. Example: `/this-is-an/example`
+2. In the `To` field, select the Page that the redirect should link to
 
 ## Different domain redirects
 Different domain redirects are handled in the DNS. There is a dedicated team responsible for doing so, and this can be request by creating a [new ticket](https://equinor.service-now.com/selfservice?id=sc_cat_item&sys_id=aa619ce6db062054b0a62b43059619fc) in 'service now'.
