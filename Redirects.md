@@ -11,3 +11,6 @@ Different domain redirects are handled in the DNS. There is a dedicated team res
 
 ## Automatic redirects
 All slugs ending with `.html` are automatically permanently redirected to the same slug without the `.html`. Example: `/this-is-another/example.html` is automatically redirected to `/this-is-another/example`
+
+## For developers
+Logic implemented in the file [_middleware.ts](https://github.com/equinor/energyvision/blob/3b8c72d5ee0654ed5e08910723fc2565db191dfa/web/pages/_middleware.ts)
