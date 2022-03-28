@@ -16,3 +16,4 @@
   * [02.02.2022](./retrospectives:-20220202)
 * [GitHub Actions](./github-actions)
 * [Satellite sites](./satellite-sites)
+* [Redirect](./redirects)
