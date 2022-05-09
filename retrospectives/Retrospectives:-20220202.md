@@ -43,11 +43,11 @@ Participants: Birte Thornquist, Fernando Lucchesi, Mette Olsen, Nils Magne Lunde
 
 ## ☑ Action items
 - [ ] Adding better acceptance criteria and describe how to test a card [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Rename column for review design to make it clear that dev team also need to test stuff [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Rename column for review design to make it clear that dev team also need to test stuff [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Guidelines to be added to the wiki about css and overall architecture and decisions made in the project [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Create issues on the board for discussing and investigating copying of content between languages [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Create issues on the board for discussing and investigating copying of content between languages [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
 - [ ] Slow updates to the web. We need to add tasks for looking into this. [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Revisit the board for "make Sanity great again". Room for improvements to the structure and terminology. [ Status: Open, Responsible: Not Assigned ]  ( Nils Magne Lunde )
-- [ ] Update dev team about progress on content in status meetings [ Status: Open, Responsible: Mette Olsen ]  ( Nils Magne Lunde )
+- [x] Revisit the board for "make Sanity great again". Room for improvements to the structure and terminology. [ Status: Done, Responsible: Not Assigned ]  ( Nils Magne Lunde )
+- [x] Update dev team about progress on content in status meetings [ Status: Done, Responsible: Mette Olsen ]  ( Nils Magne Lunde )
 
 
