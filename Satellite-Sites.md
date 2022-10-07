@@ -19,14 +19,12 @@
     * Add the configuration for the web instance. Find examples in the file.
     * Add the configuration for the studio instance. Find examples in the file.
 
-1. **Blacklist unwanted features for the satellite in the file web/common/helpers/datasetHelpers.ts**
-    * The way this is handled should be improved in a near future.
-    * A similar approach should be implemented for the studio.
+1. **White list features in the file FeatureFlags.js**
 
 1. **Push changes to main and wait for GitHub actions to run**
 
 1. **Go to manage.sanity.io and enable CORS in the API tab to the new satellite studio**
-    * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-equinor-web-sites-dev.c2.radix.equinor.com/>
+    * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-equinor-web-sites-prod.c2.radix.equinor.com/>
 
 1. **Cookiebot configuration**
     * Log in to the [Cookiebot console](https://manage.cookiebot.com/en/manage), under Domains tab, add the new satellite site url. 
