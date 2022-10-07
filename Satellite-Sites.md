@@ -5,6 +5,7 @@
 1. **Configure languages allowed by the new dataset in the file satellitesConfig.js**
     * If needed, add a new language to the languages array.
         * Nice to have: add a flag icon for the new language in the file studio/icons/countries/index.ts.
+        * Locale code list: https://www.science.co.il/language/Locale-codes.php
     * Add a new entry to the datasets array - the first value will be set as the default language.
 
 1. **Add the dataset name to the file satellites.json in the repository root**
