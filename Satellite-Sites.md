@@ -12,6 +12,9 @@
     * This triggers the creation of a docker image for both the web app and the sanity studio during the pipeline.
     * The array is read by the files .github/workflows/studio.yaml and .github/workflows/web.yaml and used as a matrix strategy for the job.
 
+1. **Create a [google tag manager container](https://tagmanager.google.com/) for the new satellite.**
+    * Create a history change trigger inside the container
+
 1. **Add the necessary radix configuration to the radixconfig.yaml file, in order to run the docker image as an app in radix.**
     * Add the configuration for the web instance. Find examples in the file.
     * Add the configuration for the studio instance. Find examples in the file.
