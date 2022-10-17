@@ -20,3 +20,4 @@
 * [Redirects](./redirects)
 * [Groups / Accesses / Sites](./Groups-–-accesses-–-sites)
 * [Migrate production data to test](./Migrate-content-for-Sanity-dataset-from-global-(production)-to-test-(global-test))
+* [Guide to upgrading dependencies](./Guide-to-upgrading-dependencies)
