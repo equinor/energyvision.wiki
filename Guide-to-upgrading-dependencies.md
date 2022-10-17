@@ -35,11 +35,6 @@ This project is set up with the tool [Snyk](https://snyk.io) to check for securi
 Generally speaking, patch (e.g. v2.0.**1**) and minor (e.g. v2.**1**.0) version updates _should_ be safe to upgrade without much hassle. We have however experienced that this is not always the case. Major version updates (e.g. v**3**.0.0) require more investigating and testing to determine whether they are safe to upgrade, and may require code changes to be compatible. Experience has shown that updates to the Sanity Studio require more thorough testing than updates to the Next.js web project.
 
 
-## Notes
-
-The Sanity dependency `@sanity/cross-dataset-duplicator` is used in a separate Studio that only a select number of approved people have access to. Upgrades for this dependency should be handled by one of the approved developers.
-
-
 ## How to upgrade
 
 Upgrades should ideally be handled individually. In some cases several can be done at once if they are related (for example all eslint related dependencies).
@@ -62,7 +57,11 @@ From the root of the repository:
 
 Experience has show that unfortunately even patch and minor level updates sometimes introduce breaking changes to our code. In addition to this, some updates may change the UI/UX of the Studio - in which case we need to inform the editorial team of these changes ahead of time.
 
-It is therefor recommended to always read the changelog(s)/release notes for any Sanity related dependency updates before upgrading them.
+It is therefor recommended to always read the changelog(s)/release notes for any Sanity related dependency updates before upgrading them. See the [checklist for Sanity Studio upgrades](#checklist-for-sanity-studio-upgrades) on what to look for when testing the Studio.
+
+### Notes
+
+The Sanity dependency `@sanity/cross-dataset-duplicator` is used in a separate Studio that only a select number of approved people have access to. Upgrades for this dependency should be handled by one of the approved developers.
 
 
 ## Checklist for Sanity Studio upgrades
