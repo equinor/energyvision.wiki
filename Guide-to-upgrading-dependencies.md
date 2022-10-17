@@ -1,7 +1,3 @@
-⚠️ this document is a work in progress ⚠️
-
----
-
 ## Index
 - [Checking for updates](#checking-for-updates)
 - [Update types](#update-types)
