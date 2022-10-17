@@ -35,6 +35,8 @@ Generally speaking, patch (e.g. v2.0.**1**) and minor (e.g. v2.**1**.0) version 
 
 Upgrades should ideally be handled individually. In some cases several can be done at once if they are related (for example all eslint related dependencies).
 
+⚠ This includes committing upgrades individually/in relevant groups as this makes it easier to revert specific upgrades in case things don't work as they should after pushing to the repository.
+
 ### Web & root
 
 As stated above, patch and minor level updates should be safe to upgrade as they are not supposed to introduce breaking changes. These you can upgrade locally with the correct package manager and simply test the project to make sure everything is working correctly before committing.
