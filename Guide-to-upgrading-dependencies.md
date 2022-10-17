@@ -103,3 +103,40 @@ Check this for each document type.
 1. Can create component with color list plugin (background color)
 2. Can change color
 3. Correct color renders in web
+
+
+## Checklist for web (Next.js app) upgrades
+
+### General
+
+1. No eslint errors
+2. Unit tests complete successfully
+3. No type errors
+4. Next.js app builds successfully
+5. Next.js app starts successfully
+
+### Pages
+
+1. Home page renders correctly.
+2. Topic pages render correctly (todo: add link to test page with all components).
+3. News articles render correctly.
+4. Magazine articles render correctly
+5. Menu renders and works correctly.
+
+### Algolia
+
+Newsroom, magazine landing page, and search pages render correctly.
+
+Check the following features:
+- Searching
+- Filtering
+- Pagination
+
+
+### Cookiebot
+
+Cookiebot popup shows up and sets cookies correctly. If cookies are not accepted, the placeholder component should render correctly.
+
+### Language
+
+The language toggle should work correctly.
