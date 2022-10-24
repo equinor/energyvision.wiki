@@ -105,6 +105,10 @@ Check this for each document type.
 3. Correct color renders in web
 
 
+### Webhooks
+1. Webhooks at https://www.sanity.io/manage ➡️ API ➡️ Webhooks work as expected
+
+
 ## Checklist for web (Next.js app) upgrades
 
 ### General
@@ -140,3 +144,8 @@ Cookiebot popup shows up and sets cookies correctly. If cookies are not accepted
 ### Language
 
 The language toggle should work correctly.
+
+
+### Redirects
+1. Redirects defined in Sanity Studio work as expected
+2. Redirects defined in Next.js middleware work as expected
