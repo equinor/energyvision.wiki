@@ -31,3 +31,6 @@
     * To add a translation to the Cookiebot dialog and the Cookie declaration component, go to the Content tab, add the language variant and fill in the relevant translation text. 
     * Verify that the correct language code is set for the data-culture attribute in the script tag of Cookiebot script. 
 
+1. **Add roles**
+    * Add roles to Sanity.io
+    * Add roles to Microsoft Azure
