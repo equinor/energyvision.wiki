@@ -34,3 +34,6 @@
 1. **Add roles**
     * Add roles to Sanity.io
     * Add roles to Microsoft Azure
+
+1. **Add allowed-origins for fotoware function app**
+    * Add the new studio url in the allowed CORS origins [to the bicep file in the internal repo](https://github.com/equinor/energyvision-internal/commit/09b548a7d1bb0c9d97c2ee2c6bcdcf170841b6d1)
