@@ -16,12 +16,12 @@
       1. `git merge fer/1234`
    1. Push the changes directly to staging. No pull request is required.
       1. `git push origin staging`
-   1. Deployment to the staging will be triggered automatically
+   1. Deployment to the staging environment will be triggered automatically
 1. Move the issue to the **Acceptance Criteria** column in the Kanban board (if the issue can be reviewed externally)
    1. Wait for external review
    1. If external review is APPROVED :white_check_mark: 
       1. Rebase and Merge the Pull Request to the main branch
-      1. Deployment to pre-prod will be triggered automatically
+      1. Deployment to pre-prod environment will be triggered automatically
    1. If external review is NOT APPROVED :x:
       1. Go back to step 3.2. (Iterate your code until it is tech-approved)
 
