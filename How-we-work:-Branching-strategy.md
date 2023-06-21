@@ -32,6 +32,6 @@
 
 1. Run the `deploy all websites/studios to prod` script through GitHub Actions
    1. Create a Release log in GitHub discussions
-   1. Post the release log link in the #envis channel on Slack
+   1. Post the release log link in the #envis Slack channel
 
 1. Close issues with the label "Ready to Deploy"
