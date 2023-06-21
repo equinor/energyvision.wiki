@@ -30,8 +30,8 @@
 
 ## Deploying to production
 
-1. Run the `deploy all websites/studio to prod` script through GitHub Actions
+1. Run the `deploy all websites/studios to prod` script through GitHub Actions
    1. Create a Release log in GitHub discussions
    1. Post the release log link in the #envis channel on Slack
 
-1. Close issues tagged with the label "ready to deploy"
+1. Close issues with the label "Ready to Deploy"
