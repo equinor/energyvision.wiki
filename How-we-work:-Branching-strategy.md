@@ -9,9 +9,9 @@
 1. Move the issue to the **Technical Review** column in the Kanban board
    1. Wait for a code review from one of the team members
    1. Iterate your code until it is tech-approved :white_check_mark:
-1. Deploy your changes to staging for external approval
+1. Deploy your changes to staging
    1. In your local environment, checkout the staging branch and pull the latest changes
-      1. `git checkout staging && git pull`
+      1. `git checkout staging && git pull origin staging`
    1. Merge your feature branch to the staging branch
       1. `git merge fer/1234`
    1. Push the changes directly to staging. No pull request is required.
