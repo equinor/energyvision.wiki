@@ -17,7 +17,9 @@
   * [02.02.2022](./retrospectives:-20220202)
   * [09.05.2022](./retrospectives:-20220509)
 * [GitHub Actions](./github-actions)
-* [Satellite sites](./satellite-sites)
+* Satellite sites
+  * [Creating satellite sites](./satellite-sites)
+  * [Decommissioning satellite sites](./)
 * [Redirects](./redirects)
 * [Groups / Accesses / Sites](./Groups-–-accesses-–-sites)
 * [Migrate production data to test](./Migrate-content-for-Sanity-dataset-from-global-(production)-to-test-(global-test))
