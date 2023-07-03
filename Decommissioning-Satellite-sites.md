@@ -24,3 +24,5 @@
 
 1. **Remove allowed-origins for fotoware function app**
     * Remove the studio url in the allowed CORS origins [to the bicep file in the internal repo](https://github.com/equinor/energyvision-internal/commit/09b548a7d1bb0c9d97c2ee2c6bcdcf170841b6d1) and deploy azure setup in order to effect this change.
+
+1. Delete the dataset from the project in sanity.io.
