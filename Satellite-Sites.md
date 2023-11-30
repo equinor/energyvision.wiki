@@ -34,6 +34,7 @@
 1. **Add roles**
     * Add roles to Sanity.io
     * Add roles to Microsoft Azure
+    * Create accessit group and role by creating a [servicenow ticket](https://equinor.service-now.com/selfservice?id=sc_cat_item_guide&table=sc_cat_item&sys_id=1c4a18fbdb1b4b00bc7af7461d9619aa)
 
 1. **Add allowed-origins for fotoware function app**
     * Add the new studio url in the allowed CORS origins [to the bicep file in the internal repo](https://github.com/equinor/energyvision-internal/blob/main/ci/biceps/fotoware-redirect/function-app.bicep#L55) and deploy azure setup in order to effect this change.
