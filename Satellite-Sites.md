@@ -23,7 +23,7 @@
 
 1. **Push changes to main and wait for GitHub actions to run**
 
-1. **Add missing secrets and variables to Radix console**
+1. **Add missing secrets and variables in Radix console**
 
 1. **Go to manage.sanity.io and enable CORS in the API tab to the new satellite studio**
     * Satellite studio url can be found in radix, or <https://studio-[insertTheNewDatasetNameHere]-equinor-web-sites-[dev|preprod|prod].c2.radix.equinor.com/>
