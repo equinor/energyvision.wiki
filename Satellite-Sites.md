@@ -21,6 +21,8 @@
 
 1. **White list features in the file FeatureFlags.js**
 
+1. **Add crawlable url to the robots.txt file**
+
 1. **Push changes to main and wait for GitHub actions to run**
 
 1. **Add missing secrets and variables in Radix console**
