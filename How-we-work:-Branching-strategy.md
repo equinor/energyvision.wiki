@@ -12,10 +12,12 @@
 1. Deploy your changes to staging
    1. In your local environment, checkout the staging branch and pull the latest changes
       1. `git checkout staging && git pull origin staging`
-   1. Merge your feature branch to the staging branch
-      1. `git merge fer/1234`
+   1. Squash and Merge your feature branch to the staging branch
+      1. `git merge --squash fer/1234`
    1. Push the changes directly to staging. No pull request is required.
       1. `git push origin staging`
+   1. Go to Github and delete your feature branch. 
+      1. Other developers if experiencing errors `git fetch --all --prune` 
    1. Deployment to the staging environment will be triggered automatically
 1. Move the issue to the **Acceptance Criteria** column in the Kanban board (if the issue can be reviewed externally)
    1. Wait for external review
