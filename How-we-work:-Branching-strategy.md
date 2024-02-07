@@ -6,7 +6,7 @@
 1. Create a Pull Request
    1. `git push origin fer/1234`
    1. Open GitHub and create a new pull request
-   1. Team convention for title: gitmoji issue title or good description #issue number
+   1. Team convention for title: `gitmoji` issue title or good description #issue number
    1. Connect Github issue in the created PR after creation
 1. Move the issue to the **Technical Review** column in the Kanban board
    1. Wait for a code review from one of the team members
