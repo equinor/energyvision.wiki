@@ -29,4 +29,5 @@ The file located at `/content/dam/statoil/documents/supply-chain/statoil-deposit
 
 
 ## Code implementation
-The whole logic is implemented in the file [middleware.ts](https://github.com/equinor/energyvision/blob/main/web/middleware.ts). In the future, we should look into refactoring/moving this logic into `next.config.js` for performance reasons.
+Some of the redirect logic is implemented in the file [middleware.ts](https://github.com/equinor/energyvision/blob/main/web/middleware.ts). 
+Rest is in the redirect.js file which is imported to next config
