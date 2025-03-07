@@ -14,7 +14,7 @@
 1. Move the issue to the **PO Acceptance** column in the Kanban board (if the issue can be reviewed externally)
    1. Wait for external review
    1. If external review is APPROVED :white_check_mark: 
-      1. Move to step 3
+      1. Move to step 4
    1. If external review is NOT APPROVED :x:
       1. Go back to step 2 (Iterate your code until it is PO accepted)
 1. Create a Pull Request
