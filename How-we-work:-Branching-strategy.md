@@ -31,7 +31,7 @@
 1. Once "Developer Accptance" is done, merge your PR.
    1. Pre prod deploy will be initiated automatically.
    1. The issue corresponding to the PR will be closed and moved to "Release" column. 
-
+1. Verify your updates in Preprod to check nothing is broken. Ask PO to verify if needed. 
 
 ## Deploying to production
 
@@ -39,5 +39,5 @@
    1. Deploying to PROD will move the cards from **Release** to **Done**
    2. Discussion is created automatically based on the issues moved from **Release** to **Done**
    3. Posting the release log link in the #envis Slack channel is done automatically.  
-   Note: Above automation only works for deploying to all webs, otherwise do these post release tasks manually. 
+   Note: Above automation only works for deploying to all webs, otherwise do these post release tasks manually. Max of 50 issues in the release column will be closed. (Think it serves the purpose for now) 
   
