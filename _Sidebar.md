@@ -7,9 +7,6 @@
   * [Meetings](./how-we-work:-meetings)
   * [Working with the backlog](./how-we-work:-working-with-the-backlog)
 * [GitHub Actions](./github-actions)
-* Satellite sites
-  * [Creating satellite sites](./satellite-sites)
-  * [Decommissioning satellite sites](./Decommissioning-Satellite-sites)
 * [Redirects](./redirects)
 * [Groups / Accesses / Sites](./Groups-–-accesses-–-sites)
 * [Migrate production data to test](./Migrate-content-for-Sanity-dataset-from-global-(production)-to-test-(global-test))
